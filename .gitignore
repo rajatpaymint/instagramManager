@@ -1,0 +1,13 @@
+.env
+my/
+logs/
+reels/
+__pycache__/
+.DS_Store
+*.mp4
+*.mov
+*.wav
+*.mp3
+node_modules/
+.wrangler/
+cloud/wrangler.json

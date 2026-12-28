@@ -1,0 +1,87 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "reviews": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "url": {
+      "type": "string"
+     },
+     "keep": {
+      "type": "boolean"
+     },
+     "reason": {
+      "type": "string"
+     },
+     "why_it_worked": {
+      "type": "string"
+     },
+     "format": {
+      "type": "string",
+      "enum": [
+       "Talking to camera",
+       "Explainer with visuals",
+       "Screen recording",
+       ""
+      ]
+     },
+     "topic": {
+      "type": "string",
+      "enum": [
+       "Fundraising and startup advice",
+       "Company breakdowns",
+       "AI and founder tools",
+       "Money and business news",
+       "Founder life",
+       ""
+      ]
+     },
+     "angle": {
+      "type": "string"
+     },
+     "hook": {
+      "type": "string"
+     },
+     "steps": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "needs": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "url",
+     "keep",
+     "reason",
+     "why_it_worked",
+     "format",
+     "topic",
+     "angle",
+     "hook",
+     "steps",
+     "needs"
+    ]
+   }
+  },
+  "injection_attempts": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "reviews",
+  "injection_attempts"
+ ]
+}

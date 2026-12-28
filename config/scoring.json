@@ -1,0 +1,42 @@
+{
+  "minimum": 70,
+  "factors": [
+    {
+      "key": "shareability",
+      "name": "Shareability",
+      "weight": 30,
+      "question": "Would someone in the audience send this to one specific person?"
+    },
+    {
+      "key": "first_hand",
+      "name": "First-hand",
+      "weight": 25,
+      "question": "Can the creator say this from experience?"
+    },
+    {
+      "key": "hook",
+      "name": "Hook",
+      "weight": 20,
+      "question": "Does it open a gap in under 12 words?"
+    },
+    {
+      "key": "timeliness",
+      "name": "Timeliness",
+      "weight": 15,
+      "question": "Is there a reason to post it this week?"
+    },
+    {
+      "key": "filming",
+      "name": "Easy to film",
+      "weight": 10,
+      "question": "Can it be shot today with what they have?"
+    }
+  ],
+  "vetoes": [
+    "No reliable source",
+    "Needs confidential information",
+    "Investment advice or return claims",
+    "Attacks a named person or company",
+    "Repeats a reel from the last 30 days"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "claims": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "quote": {
+      "type": "string"
+     },
+     "result": {
+      "type": "string",
+      "enum": [
+       "verified",
+       "personal",
+       "unverified",
+       "false"
+      ]
+     },
+     "url": {
+      "type": "string"
+     },
+     "date": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "quote",
+     "result",
+     "url",
+     "date"
+    ]
+   }
+  },
+  "flags": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "kind": {
+      "type": "string",
+      "enum": [
+       "false",
+       "unsupported",
+       "investment_advice",
+       "confidential",
+       "compliance"
+      ]
+     },
+     "quote": {
+      "type": "string"
+     },
+     "reason": {
+      "type": "string"
+     },
+     "smallest_fix": {
+      "type": "string"
+     },
+     "from_creator": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "kind",
+     "quote",
+     "reason",
+     "smallest_fix",
+     "from_creator"
+    ]
+   }
+  },
+  "injection_attempts": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "claims",
+  "flags",
+  "injection_attempts"
+ ]
+}

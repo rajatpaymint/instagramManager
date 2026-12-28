@@ -1,0 +1,154 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "topics": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "topic": {
+      "type": "string"
+     },
+     "hook": {
+      "type": "string"
+     },
+     "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "shareability": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 30
+       },
+       "first_hand": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 25
+       },
+       "hook": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 20
+       },
+       "timeliness": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 15
+       },
+       "filming": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10
+       }
+      },
+      "required": [
+       "shareability",
+       "first_hand",
+       "hook",
+       "timeliness",
+       "filming"
+      ]
+     },
+     "reasons": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+       "shareability": {
+        "type": "string"
+       },
+       "first_hand": {
+        "type": "string"
+       },
+       "hook": {
+        "type": "string"
+       },
+       "timeliness": {
+        "type": "string"
+       },
+       "filming": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "shareability",
+       "first_hand",
+       "hook",
+       "timeliness",
+       "filming"
+      ]
+     },
+     "vetoes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "promise": {
+      "type": "string"
+     },
+     "forwarder": {
+      "type": "string"
+     },
+     "needs_from_creator": {
+      "type": "string"
+     },
+     "risk": {
+      "type": "string"
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "url": {
+         "type": "string"
+        },
+        "date": {
+         "type": "string"
+        },
+        "claim": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "url",
+        "date",
+        "claim"
+       ]
+      }
+     },
+     "why_now": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "topic",
+     "hook",
+     "scores",
+     "reasons",
+     "vetoes",
+     "promise",
+     "forwarder",
+     "needs_from_creator",
+     "risk",
+     "evidence",
+     "why_now"
+    ]
+   }
+  },
+  "injection_attempts": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "topics",
+  "injection_attempts"
+ ]
+}

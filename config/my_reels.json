@@ -1,0 +1,15 @@
+{
+  "formats": {
+    "Talking to camera": "The creator speaks straight to camera, with captions and graphics added in the edit",
+    "Explainer with visuals": "The creator's voice over charts, documents, news clippings or a company breakdown",
+    "Screen recording": "The creator shows a tool, website, spreadsheet or document on screen while explaining it"
+  },
+  "topics": {
+    "Fundraising and startup advice": "The core of the page",
+    "Company breakdowns": "How a business makes money, grew or failed. Never negative about named people or companies",
+    "AI and founder tools": "Useful AI tools, workflows and automations for people building companies",
+    "Money and business news": "Tax, policy, schemes and money explainers. No investment advice",
+    "Founder life": "Mistakes, co-founders and lessons. Only from confirmed facts, with gaps marked"
+  },
+  "cannot_make": ["Skits and acted scenes", "Interviews, street questions or podcast clips", "Reels that need co-founders or other people on camera"]
+}

@@ -1,0 +1,54 @@
+{
+  "news": [
+    {
+      "name": "Inc42",
+      "url": "https://inc42.com/feed/"
+    },
+    {
+      "name": "Entrackr",
+      "url": "https://entrackr.com/rss"
+    },
+    {
+      "name": "YourStory",
+      "url": "https://yourstory.com/feed"
+    },
+    {
+      "name": "ET Startups",
+      "url": "https://economictimes.indiatimes.com/tech/startups/rssfeeds/78570540.cms"
+    },
+    {
+      "name": "MediaNama",
+      "url": "https://www.medianama.com/feed/"
+    },
+    {
+      "name": "Google News: founders",
+      "url": "https://news.google.com/rss/search?q=indian+startup+founders+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
+    },
+    {
+      "name": "Google News: fundraising",
+      "url": "https://news.google.com/rss/search?q=startup+fundraising+india+venture+capital+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
+    },
+    {
+      "name": "Google News: policy",
+      "url": "https://news.google.com/rss/search?q=startup+india+DPIIT+OR+SEBI+OR+angel+tax+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
+    }
+  ],
+  "trends": [
+    {
+      "name": "Google Trends India",
+      "url": "https://trends.google.com/trending/rss?geo=IN"
+    }
+  ],
+  "reddit": [],
+  "hacker_news": "startup",
+  "graph_version": "v27.0",
+  "x": {
+    "queries": [
+      "(founder OR founders OR startup OR startups) (india OR indian OR bengaluru) lang:en -is:retweet -is:reply min_likes:50",
+      "(fundraising OR \"term sheet\" OR \"angel investor\" OR \"seed round\" OR VC) (india OR indian) lang:en -is:retweet -is:reply min_likes:20"
+    ],
+    "posts_per_query": 30,
+    "usd_per_post": 0.005,
+    "monthly_usd": 5
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "accounts": [
+    {
+      "username": "casarthakahuja",
+      "group": "india_business",
+      "youtube": "UCzHDKR4zchL8NbFWMKgR0BQ"
+    },
+    {
+      "username": "venturevoices.in",
+      "group": "india_media"
+    },
+    {
+      "username": "thethinkschool",
+      "group": "india_business",
+      "youtube": "UCKZozRVHRYsYHGEyNKuhhdA"
+    },
+    {
+      "username": "mehakmarketing",
+      "group": "india_marketing",
+      "youtube": "UCQgxI_hEW5mPfJ9CzNIj3JQ"
+    },
+    {
+      "username": "hormozi",
+      "group": "global",
+      "youtube": "UCUyDOdBWhC1MCxEjC46d-zw"
+    },
+    {
+      "username": "fundingirl",
+      "group": "other"
+    },
+    {
+      "username": "mesa.school",
+      "group": "other"
+    },
+    {
+      "username": "startupboyanish",
+      "group": "other"
+    },
+    {
+      "username": "ask.nikhil",
+      "group": "other"
+    },
+    {
+      "username": "aashna.talks",
+      "group": "other"
+    },
+    {
+      "username": "chaptersbyananya",
+      "group": "other"
+    },
+    {
+      "username": "theeasyvc",
+      "group": "other"
+    },
+    {
+      "username": "forumshah24",
+      "group": "other"
+    },
+    {
+      "username": "thefundguy",
+      "group": "other"
+    },
+    {
+      "username": "vcpearlagarwal",
+      "group": "other"
+    }
+  ],
+  "outlier_multiple": 3,
+  "sample_size": 30,
+  "min_age_hours": 48
+}

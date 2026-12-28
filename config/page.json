@@ -1,0 +1,16 @@
+{
+  "handle": "@sample_founder_change_this_handle",
+  "instagram_user_id": "",
+  "audience": "Indian founders, mostly early stage",
+  "content": "Startups and fundraising from a builder's point of view, based on first-hand experience",
+  "language": "English with burnt-in captions. One natural Hindi line is fine",
+  "target_seconds": 35,
+  "skit_seconds": 20,
+  "story_seconds": 45,
+  "reels_per_week": 4,
+  "post_times_ist": {
+    "weekday": "7:30 pm",
+    "saturday": "8:30 pm",
+    "sunday": "9 pm"
+  }
+}
