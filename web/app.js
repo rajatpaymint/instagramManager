@@ -77,7 +77,7 @@ const chip = m => h('span', {class: 'chip' + (m >= 3 ? ' hot' : '')}, m ? `${m}x
 
 function shell(page) {
   const need = open().filter(waiting).length + (state.facts_to_confirm ? 1 : 0);
-  $('#nav').replaceChildren(...[['today', 'Today'], ['reels', 'Reels'], ['instagram', 'My Instagram'], ['giveaways', 'Giveaways'], ['ideas', 'Standout Ideas'], ['competitors', 'Competitors'], ['sources', 'Sources'], ['knowledge', 'Knowledge']].map(([id, name]) =>
+  $('#nav').replaceChildren(...[['today', 'Today'], ['reels', 'Reels'], ['instagram', 'My Instagram'], ['giveaways', 'Automations'], ['ideas', 'Standout Ideas'], ['competitors', 'Competitors'], ['sources', 'Sources'], ['knowledge', 'Knowledge']].map(([id, name]) =>
     h('a', {href: '#' + id, ...(id === page || id === 'reels' && ['new', 'reel'].includes(page) || id === 'ideas' && page === 'shortlist' ? {'aria-current': 'page'} : {})}, icon(id), name, id === 'today' && need ? h('span', {class: 'n'}, need) : null)));
   $('#foot').replaceChildren(h('i', {class: 'meter'}, h('u', {style: `width:${Math.min(100, state.cap ? state.spent / state.cap * 100 : 0)}%`})), h('span', {}, `$${state.spent.toFixed(2)} of $${state.cap} used this month`), h('span', {}, 'Runs only on this Mac'));
 }
@@ -327,7 +327,7 @@ function giveaways(d) {
     g.people.length ? fold('people ' + g.id, `People (${g.people.length})`, false, h('ul', {class: 'plain'}, g.people.map(x => h('li', {}, h('div', {class: 'split'}, h('span', {}, '@' + x.name), h('span', {class: 'mut'}, PERSON[x.state])), x.why ? h('p', {class: 'mut sm'}, x.why) : null)))) : null)); };
   const any = d.giveaways.some(g => g.status === 'live' && g.place === 'mac'), cloudy = d.giveaways.some(g => g.place === 'cloud');
   const at = iso => new Date(iso).toLocaleString('en-IN', {day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit'});
-  return [h('div', {class: 'head'}, h('div', {}, h('h1', {}, 'Giveaways'), h('p', {class: 'mut'}, 'Someone comments a keyword, gets a DM, taps the button and gets the giveaway.')), btn('New giveaway', async () => { gift = {...GIFT, ...d.follow, replies: [...GIFT.replies]}; await render(true); }, 'btn')),
+  return [h('div', {class: 'head'}, h('div', {}, h('h1', {}, 'Automations'), h('p', {class: 'mut'}, 'Someone comments a keyword, gets a DM, taps the button and gets the giveaway.')), btn('New giveaway', async () => { gift = {...GIFT, ...d.follow, replies: [...GIFT.replies]}; await render(true); }, 'btn')),
     any && d.problem ? h('div', {class: 'note'}, h('div', {}, h('b', {}, 'The last check failed'), h('p', {class: 'mut'}, d.problem + ' It keeps trying.')), go('Open Sources', 'sources')) : null,
     cloudy && d.cloud.problem ? h('div', {class: 'note'}, h('div', {}, h('b', {}, 'Problem on Cloudflare'), h('p', {class: 'mut'}, d.cloud.problem))) : null,
     any ? h('p', {class: 'mut'}, (d.cloud.ready ? 'Some giveaways run on this Mac. ' : '') + 'Keep this app open and your Mac awake. Replies wait while it is closed, and catch up when it opens.') : null,
